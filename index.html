@@ -315,6 +315,7 @@
         text-decoration-color: #1a1a1a;
       }
       /* --- The Trifecta Section --- */
+      /* --- 
       .trifecta-wrapper {
         max-width: 1050px;
         margin: 20px auto;
@@ -389,8 +390,9 @@
         font-size: 0.95rem;
         line-height: 1.5;
       }
-
+       --- */
       /* --- Unifying the Revenue Ecosystem Section --- */
+      /* --- 
       .unifying-wrapper {
         max-width: 1200px;
         margin: 20px auto;
@@ -433,7 +435,146 @@
         line-height: 1.5;
         flex-grow: 1;
       }
+       --- */
 
+   /* --- BIG PLOT --- */
+      
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+      margin: 0;
+      padding: 40px 20px;
+      line-height: 1.6;
+    }
+
+    .ea-container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    /* Step 1: Universal Dilemma */
+    .ea-dilemma {
+      margin-bottom: 36px;
+    }
+
+    .ea-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #555555;
+      margin: 0 0 8px;
+    }
+
+    .ea-dilemma h2 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      margin: 0 0 14px;
+      color: #111111;
+    }
+
+    .ea-dilemma p {
+      font-size: 1.05rem;
+      color: #333333;
+      margin: 0;
+    }
+
+    /* Step 2: BIG PLOT Framework */
+    .ea-framework-header {
+      margin-bottom: 20px;
+    }
+
+    .ea-framework-header h3 {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin: 0 0 6px;
+      color: #111111;
+    }
+
+    .ea-framework-header p {
+      font-size: 0.98rem;
+      color: #555555;
+      margin: 0;
+    }
+
+    .ea-band {
+      border: 1.5px solid #111111;
+      border-radius: 8px;
+      padding: 16px 20px;
+      background-color: #fafafa;
+      margin-bottom: 16px;
+    }
+
+    .ea-band-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: #111111;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .ea-band-text {
+      font-size: 0.94rem;
+      color: #333333;
+    }
+
+    .ea-pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .ea-pillar-card {
+      border: 1.5px solid #111111;
+      border-radius: 8px;
+      padding: 18px;
+      background-color: #ffffff;
+    }
+
+    .ea-pillar-card h4 {
+      margin: 0 0 10px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111111;
+      border-bottom: 1px solid #e5e5e5;
+      padding-bottom: 8px;
+    }
+
+    .ea-pillar-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: #333333;
+    }
+
+    /* Step 3: Mantra Punchline */
+    .ea-mantra {
+      border-left: 4px solid #111111;
+      margin: 28px 0 0;
+      padding: 20px 24px;
+      background-color: #f4f4f4;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .ea-mantra-quote {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #111111;
+      margin: 0 0 10px;
+    }
+
+    .ea-mantra-sub {
+      font-size: 0.96rem;
+      color: #333333;
+      margin: 0;
+    }
+
+
+
+ 
       /* --- Footer --- */
       .site-footer {
         padding: 35px 20px;
@@ -783,7 +924,90 @@
       </div>
     </section>
 
-    <!-- Solution #489BCF -->
+     <div class="ea-container">
+
+    <!-- STEP 1: THE UNIVERSAL DILEMMA -->
+    <section class="ea-dilemma">
+      <p class="ea-eyebrow">Enterprise Architecture Operating Model</p>
+      <h2>The Core Enterprise Architecture Dilemma</h2>
+      <p>
+        Every large transformation pulls an organization in competing directions. Program leaders push for
+        <strong>speed and new capabilities</strong>, operations teams demand <strong>stability and security</strong>,
+        and finance demands <strong>lower costs and zero technical debt</strong>. When teams optimize for their
+        own corner in isolation, projects stall, budgets bloat, and data silos multiply.
+      </p>
+    </section>
+
+    <!-- STEP 2: THE BIG PLOT FRAMEWORK -->
+    <section class="ea-framework">
+      <div class="ea-framework-header">
+        <h3>The BIG PLOT Operating Framework</h3>
+        <p>Six interconnected pillars that align strategy, delivery, and lifecycle sustainability:</p>
+      </div>
+
+      <!-- Top Cross-Cutting Governance Band -->
+      <div class="ea-band">
+        <span class="ea-band-title">G — Governance (Cross-Cutting)</span>
+        <span class="ea-band-text">
+          Security-by-design, Paved Roads (reference architectures), compliance guardrails, Architecture Decision Records (ADRs), and exception arbitration across all pillars.
+        </span>
+      </div>
+
+      <!-- Four Core Vertical Pillars -->
+      <div class="ea-pillars-grid">
+        <div class="ea-pillar-card">
+          <h4>B — Business Alignment</h4>
+          <p>
+            Executive strategy translation, policy mandate mapping, capability modeling, value-stream &amp; customer/citizen journey design, solution architecture, M&amp;A / inter-agency alignment.
+          </p>
+        </div>
+
+        <div class="ea-pillar-card">
+          <h4>I — Integration</h4>
+          <p>
+            API standards, canonical data models, data governance, cross-department and inter-agency interoperability, eliminating point-to-point silos.
+          </p>
+        </div>
+
+        <div class="ea-pillar-card">
+          <h4>P — Pipeline</h4>
+          <p>
+            Future horizon planning, investment prioritization, new project budgeting &amp; TCO sizing, vendor selection &amp; build-vs.-buy, in-flight guidance, platform reuse.
+          </p>
+        </div>
+
+        <div class="ea-pillar-card">
+          <h4>LO — Lights On</h4>
+          <p>
+            Engineering design, production uptime, runtime security, disaster recovery, vulnerability patching, capacity scaling, SLA resilience.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Cross-Cutting Technical Debt Band -->
+      <div class="ea-band">
+        <span class="ea-band-title">T — Technical Debt (Cross-Cutting)</span>
+        <span class="ea-band-text">
+          Legacy decommissioning, application rationalization, license consolidation, refactoring roadmaps, and Run-vs.-Grow budget rebalancing.
+        </span>
+      </div>
+
+      <!-- STEP 3: THE MANTRA PUNCHLINE -->
+      <blockquote class="ea-mantra">
+        <p class="ea-mantra-quote">
+          "Conflicts across the BIG PLOT are natural. Enterprise Architecture does not stop the work—it does the arbitrage among them."
+        </p>
+        <p class="ea-mantra-sub">
+          Whether balancing Sales velocity against ASC 606 compliance in global Quote-to-Cash, or balancing rapid policy delivery against statutory privacy in state Health and Human Services, Enterprise Architecture surfaces the exact trade-offs so leadership can move forward with confidence.
+        </p>
+      </blockquote>
+    </section>
+
+  </div>
+
+
+
+    <!--  
     <section class="contentsection" id="threepillars">
       <div class="solutiondiv">
         <h3 class="section-heading-blue-mt">
@@ -800,7 +1024,9 @@
           </p>
 
           <div class="trifecta-grid">
+    -->
             <!-- Phase 1 Card -->
+      <!-- 
             <div class="trifecta-card">
               <span class="trifecta-badge badge-w1">World 1</span>
               <h4 class="trifecta-title">
@@ -812,8 +1038,10 @@
                 business margins.
               </p>
             </div>
+    -->
 
             <!-- Phase 2 Card -->
+    <!-- 
             <div class="trifecta-card">
               <span class="trifecta-badge badge-w2">World 2</span>
               <h4 class="trifecta-title">
@@ -826,8 +1054,10 @@
                 and backend obligation fulfillment.
               </p>
             </div>
+    <!-- 
 
             <!-- Phase 3 Card -->
+    <!-- 
             <div class="trifecta-card">
               <span class="trifecta-badge badge-w3">World 3</span>
               <h4 class="trifecta-title">
@@ -844,8 +1074,9 @@
         </div>
       </div>
     </section>
-
+-->
     <!-- Unifying the Revenue Ecosystem Section -->
+    <!-- 
     <section class="contentsection" id="unifying">
       <div class="solutiondiv">
         <h3 class="section-heading-dark">Unifying the Revenue Ecosystem</h3>
@@ -858,7 +1089,10 @@
           </p>
 
           <div class="unifying-grid">
+     -->
+    
             <!-- Pillar 1 -->
+    <!-- 
             <div class="unifying-card">
               <h4 class="unifying-title">Revenue Lifecycle Management (RLM)</h4>
               <p class="unifying-desc">
@@ -867,8 +1101,9 @@
                 within the Salesforce Revenue Cloud Advanced ecosystem.
               </p>
             </div>
-
+-->
             <!-- Pillar 2 -->
+    <!-- 
             <div class="unifying-card">
               <h4 class="unifying-title">Salesforce CPQ &amp; Billing</h4>
               <p class="unifying-desc">
@@ -877,8 +1112,9 @@
                 across multi-entity business frameworks.
               </p>
             </div>
-
+-->
             <!-- Pillar 3 -->
+     <!-- 
             <div class="unifying-card">
               <h4 class="unifying-title">Edge-Case Architecture</h4>
               <p class="unifying-desc">
@@ -887,8 +1123,9 @@
                 in non-standard manufacturing and service environments.
               </p>
             </div>
-
+-->
             <!-- Pillar 4 -->
+      <!-- 
             <div class="unifying-card">
               <h4 class="unifying-title">PLM Asset Strategy</h4>
               <p class="unifying-desc">
@@ -896,8 +1133,10 @@
                 physical supply chain data with digital license lifecycles.
               </p>
             </div>
+-->
 
             <!-- Pillar 5 -->
+     <!-- 
             <div class="unifying-card">
               <h4 class="unifying-title">Financial Governance</h4>
               <p class="unifying-desc">
@@ -910,8 +1149,10 @@
           </div>
         </div>
       </div>
+   
     </section>
-
+   -->
+    
     <footer class="site-footer">
       <p class="footer-text">
         &copy; 2026 Ravi Gandavarapu. Code and frameworks are open-sourced under
