@@ -625,6 +625,38 @@
         letter-spacing: 0.5px;
         white-space: nowrap; /* Ensures the badge text never wraps */
       }
+
+
+      .diagnosys-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.diagnosys-note {
+  border: 2px solid #000000;
+  border-radius: 12px;
+  padding: 20px;
+  /* Ensures cards in the same row match height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Responsive fallback for tablets and mobile screens */
+@media (max-width: 992px) {
+  .diagnosys-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .diagnosys-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
     </style>
   </head>
 
@@ -836,9 +868,8 @@
       </div>
     </section>
 -->
-    <br>
-    <hr class="transition-hr" id="observed" />
 
+    <hr class="transition-hr" id="observed" />
     <!-- Companies Worked With -->
     <section class="contentsection" id="worked">
       <h3 class="section-heading-blue">
@@ -881,6 +912,51 @@
     </p>
 
     <!-- Typical Problems -->
+    <section class="contentsection" id="uphill">
+  <h3 class="section-heading-dark-sm">
+    Typical Uphill Challenges in Customer Process
+  </h3>
+
+  <div class="diagnosys-grid">
+    <div class="diagnosys-note bg-yellow text-dark">
+      <strong>Financial Integrity</strong>: Mismanaged
+      <strong>cost tracking</strong> and volatile expense variables that
+      consistently erode project margins.
+    </div>
+    <div class="diagnosys-note bg-pink text-dark">
+      <strong>Operational Friction</strong>: A fragmented quote-to-order
+      workflow further complicated by complex
+      <strong>legal mandates</strong> and compliance hurdles.
+    </div>
+    <div class="diagnosys-note bg-cyan text-dark">
+      <strong>Architectural Rigidity</strong>: Rigid revenue cycles that
+      lack the modularity to sustain continuous
+      <strong>acquisitions and divestitures</strong>.
+    </div>
+    <div class="diagnosys-note bg-gold text-muted-dark">
+      <strong>Fiscal Risk</strong>: Unexpected revenue recognition
+      anomalies that threaten the organizational structure and
+      <strong>tax compliance</strong>.
+    </div>
+    <div class="diagnosys-note bg-yellow text-muted-dark">
+      <strong>Strategic Governance</strong>: The critical need to restrain
+      and govern sales velocity under unique
+      <strong>regulatory or geopolitical</strong> conditions.
+    </div>
+    <div class="diagnosys-note bg-pink text-muted-dark">
+      <strong>Transformation Lag</strong>: Significant operational drag
+      and internal friction resulting from a fundamental
+      <strong>shift in business</strong> strategy.
+    </div>
+    <div class="diagnosys-note bg-cyan text-muted-dark">
+      <strong>Data Integrity</strong>: A complex supply chain and
+      <strong>data genealogy</strong> crisis that prevents a unified view
+      of the product lifecycle.
+    </div>
+  </div>
+</section>
+
+     <!-- 
     <section class="contentsection" id="uphill">
       <h3 class="section-heading-dark-sm">
         Typical Uphill Challenges in Customer Process
@@ -935,8 +1011,9 @@
         </div>
       </div>
     </section>
-
-    <br><br>
+ -->
+    <br>
+    <hr class="transition-hr" id="observed" />
 
      <div class="ea-container">
     <!-- STEP 1: THE UNIVERSAL DILEMMA -->
