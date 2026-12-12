@@ -6,15 +6,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!--  description -->
-    <meta name="description" content="SalesRevCloud" />
-    <meta name="author" content="SalesRevCloud" />
+    <meta name="description" content="Architecture In Action" />
+    <meta name="author" content="Architecture In Action" />
 
-    <meta property="og:url" content="http://www.salesrevcloud.com" />
+    <meta property="og:url" content="https://archinaction.github.io" />
     <meta
       property="org:description"
-      content="SalesRevCloud"
+      content="Architecture In Action"
     />
-    <meta property="og:title" content="SalesRevCloud" />
+    <meta property="og:title" content="Architecture In Action" />
 
     <!-- title  -->
     <title>SalesRevCloud</title>
@@ -621,14 +621,14 @@
       }
 
 
-      .diagnosys-grid {
+      .stickynote-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   margin-top: 20px;
 }
 
-.diagnosys-note {
+.stickynote-note {
   border: 1px solid #0066cc;
   border-radius: 8px !important;
   box-shadow: none !important;
@@ -642,15 +642,127 @@
 
 /* Responsive fallback for tablets and mobile screens */
 @media (max-width: 992px) {
-  .diagnosys-grid {
+  .stickynote-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 600px) {
-  .diagnosys-grid {
+  .stickynote-grid {
     grid-template-columns: 1fr;
   }
+}
+
+      /* Sticky Notes */
+
+/* Optional Whiteboard Container */
+.whiteboard-container {
+    background-color: #f8f9fa;
+    background-image: radial-gradient(#e0e0e0 1px, transparent 1px);
+    background-size: 20px 20px;
+    padding: 40px 20px;
+    border: 8px solid #d1d5db;
+    border-radius: 8px;
+}
+
+.stickynote-row {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 20px;
+    align-items: flex-start; /* Keeps columns aligned at the top */
+    justify-content: center;
+    margin: 0 auto;
+}
+
+/* Fixed trailing comma bug from original CSS */
+.stickynote-column-left,
+.stickynote-column-right,
+.stickynote-column-center {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    row-gap: 24px;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 0 auto;
+}
+
+/* Middle column has thin image */
+.stickynote-column-center {
+    flex: 0.3;
+}
+
+/* Image Styling */
+.stickynote-image {
+    width: 82px;
+    height: auto;
+    display: block;
+    flex-shrink: 0;
+    border-radius: 3px;
+}
+
+/* Realistic Sticky Note (No Animation) */
+.stickynote-note {
+    position: relative;
+    width: 100%;
+    min-height: 160px;
+    padding: 36px 18px 20px 18px; /* Extra top padding clears the adhesive strip */
+    box-sizing: border-box;
+    text-align: left;
+    color: #333333;
+    
+    /* Matches the warm yellow & darker top adhesive strip in the image */
+    background: linear-gradient(
+        180deg,
+        #d6cb6d 0%,
+        #d8cd6f 16%,
+        #e5db7d 18%,
+        #e4da7b 100%
+    );
+
+    /* Slight bottom-left curve to mimic lifted paper */
+    border-bottom-left-radius: 35px 12px;
+    
+    /* Subtle base shadow */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.12);
+    z-index: 1;
+}
+
+/* Deep cast shadow under the lifted bottom-left corner */
+.stickynote-note::before {
+    content: "";
+    position: absolute;
+    bottom: 8px;
+    left: 6px;
+    width: 55%;
+    height: 20px;
+    background: rgba(0, 0, 0, 0.28);
+    transform: rotate(-4deg);
+    filter: blur(5px);
+    z-index: -1;
+}
+
+/* The folded/curled paper flap on the bottom-left */
+.stickynote-note::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 45px;
+    height: 22px;
+    background: linear-gradient(
+        155deg,
+        #f2ea9b 0%,
+        #dfd474 55%,
+        #bfb456 100%
+    );
+    border-top-right-radius: 12px 8px;
+    border-bottom-left-radius: 35px 12px;
+    box-shadow: 2px -2px 4px rgba(0, 0, 0, 0.12);
+    transform: rotate(-3deg);
+    transform-origin: bottom left;
 }
 
     </style>
@@ -888,60 +1000,71 @@
     </section>
 -->
 
-    <hr class="transition-hr" id="observed" />
-    <!-- Typical Problems -->
+<hr class="transition-hr" id="observed" />
+    
+    <!-- Typical Problems On Sticky Notes -->
         <p class="ea-eyebrow">The Problem: With Enterprise Architecture</p>
-    <section class="contentsection" id="problem">
-  
+    
+  <section class="contentsection" id="problem">
   <h3 class="section-heading-dark">
     Uphill Challenges in Customer Process
   </h3>
+    
+  <div class="whiteboard-container">
+    <div class="diagnosys-row">
+      
+    <div class="diagnosys-column-left">
 
-
-
-
-  <div class="diagnosys-grid">
-    <div class="diagnosys-note bg-yellow text-dark">
+      <div class="diagnosys-note">
       <strong>Financial Integrity:</strong> Unchecked
       <strong>total cost of ownership (TCO)</strong> and mounting technical debt
       that steadily erode enterprise margins and innovation budgets.
+</div>
+      
     </div>
+      
     
-    <div class="diagnosys-note bg-pink text-dark">
+    <div class="diagnosys-column-center">
+       <div class="diagnosys-note">
       <strong>Operational Friction:</strong> Fragmented end-to-end workflows
       complicated by competing <strong>policy mandates</strong>, departmental
       silos, and compliance hurdles.
+         </div>
     </div>
     
-    <div class="diagnosys-note bg-cyan text-dark">
+    <div class="diagnosys-column-right">
+      <div class="diagnosys-note">
       <strong>Architectural Rigidity:</strong> Tightly coupled legacy platforms
       that lack the modularity to absorb
       <strong>mergers, acquisitions, or new program launches</strong>.
+         </div>
     </div>
-    
-    <div class="diagnosys-note bg-gold text-muted-dark">
+    <!--
+    <div class="stickynote-note bg-gold text-muted-dark">
       <strong>Fiscal Risk:</strong> Downstream billing, grant, or revenue
       recognition anomalies that threaten <strong>audit readiness</strong> and
       regulatory compliance.
     </div>
     
-    <div class="diagnosys-note bg-yellow text-muted-dark">
+    <div class="stickynote-note bg-yellow text-muted-dark">
       <strong>Strategic Governance:</strong> The constant tension between
       accelerating <strong>delivery velocity</strong> and enforcing strict
       security, privacy, and statutory guardrails.
     </div>
     
-    <div class="diagnosys-note bg-pink text-muted-dark">
+    <div class="stickynote-note bg-pink text-muted-dark">
       <strong>Transformation Lag:</strong> Execution drag and organizational
       friction when translating <strong>executive strategy</strong> into
       day-to-day platform delivery.
     </div>
     
-    <div class="diagnosys-note bg-cyan text-muted-dark">
+    <div class="stickynote-note bg-cyan text-muted-dark">
       <strong>Data Integrity:</strong> Disconnected master records and
       <strong>data genealogy</strong> gaps that prevent a single source of
       truth across the enterprise lifecycle.
     </div>
+
+      -->
   </div>
 
 </section>
@@ -952,48 +1075,48 @@
         Typical Uphill Challenges in Customer Process
       </h3>
 
-      <div class="diagnosys-row">
-        <div class="diagnosys-column-left">
-          <div class="diagnosys-note left bg-yellow text-dark">
+      <div class="stickynote-row">
+        <div class="stickynote-column-left">
+          <div class="stickynote-note left bg-yellow text-dark">
             <strong>Financial Integrity</strong>: Mismanaged
             <strong>cost tracking</strong> and volatile expense variables that
             consistently erode project margins.
           </div>
-          <div class="diagnosys-note left bg-pink text-dark mt-10">
+          <div class="stickynote-note left bg-pink text-dark mt-10">
             <strong>Operational Friction</strong>: A fragmented quote-to-order
             workflow further complicated by complex
             <strong>legal mandates</strong> and compliance hurdles.
           </div>
-          <div class="diagnosys-note left bg-cyan text-dark mt-20">
+          <div class="stickynote-note left bg-cyan text-dark mt-20">
             <strong>Architectural Rigidity</strong>: Rigid revenue cycles that
             lack the modularity to sustain continuous
             <strong>acquisitions and divestitures</strong>.
           </div>
-          <div class="diagnosys-note right bg-gold text-muted-dark mt-10">
+          <div class="stickynote-note right bg-gold text-muted-dark mt-10">
             <strong>Fiscal Risk</strong>: Unexpected revenue recognition
             anomalies that threaten the organizational structure and
             <strong>tax compliance</strong>.
           </div>
         </div>
-        <div class="diagnosys-column-center">
+        <div class="stickynote-column-center">
           <img
             src="./salesrev_files/img/obs.png"
             alt="small entrance"
-            class="diagnosys-image"
+            class="stickynote-image"
           />
         </div>
-        <div class="diagnosys-column-right">
-          <div class="diagnosys-note right bg-yellow text-muted-dark">
+        <div class="stickynote-column-right">
+          <div class="stickynote-note right bg-yellow text-muted-dark">
             <strong>Strategic Governance</strong>: The critical need to restrain
             and govern sales velocity under unique
             <strong>regulatory or geopolitical</strong> conditions.
           </div>
-          <div class="diagnosys-note right bg-pink text-muted-dark mt-20">
+          <div class="stickynote-note right bg-pink text-muted-dark mt-20">
             <strong>Transformation Lag</strong>: Significant operational drag
             and internal friction resulting from a fundamental
             <strong>shift in business</strong> strategy.
           </div>
-          <div class="diagnosys-note right bg-cyan text-muted-dark mt-20">
+          <div class="stickynote-note right bg-cyan text-muted-dark mt-20">
             <strong>Data Integrity</strong>: A complex supply chain and
             <strong>data genealogy</strong> crisis that prevents a unified view
             of the product lifecycle.
